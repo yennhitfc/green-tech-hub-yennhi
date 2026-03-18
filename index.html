@@ -1,73 +1,180 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <title>Green Tech Hub</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Tech Hub</title>
 
-  <!-- AOS Animation -->
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
 
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">🌱 Green Tech</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="menu">
+      <ul class="navbar-nav gap-3">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="solutions.html">Solutions</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
 <!-- HERO -->
-<section class="hero">
-  <div class="overlay" data-aos="fade-up">
-    <h1>Green Tech Hub</h1>
-    <p>Technology for a Greener Future</p>
-    <a href="#contact" class="btn">Get Started</a>
+<section class="hero-section d-flex align-items-center text-center text-white">
+
+  <div class="overlay"></div>
+
+  <div class="container hero-content">
+    <h1 class="fw-bold">Green Tech Hub</h1>
+    <p class="lead">Technology for a Greener Future</p>
+    <a href="solutions.html" class="btn btn-light btn-lg mt-3">
+      Explore Solutions
+    </a>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about-section py-5">
+  <div class="container text-center">
+    <h2 class="mb-3">About Us</h2>
+    <p class="text-muted mx-auto" style="max-width:600px;">
+      We provide innovative green technology solutions to help businesses 
+      and communities move toward a sustainable future.
+    </p>
   </div>
 </section>
 
-<!-- SOLUTIONS -->
-<section class="solutions">
-  <h2 data-aos="fade-down">Our Solutions</h2>
+<!-- FEATURES -->
+<section class="features-section py-5">
+  <div class="container text-center">
+    <h2 class="mb-5">Why Choose Us?</h2>
 
-  <div class="solution-container">
+    <div class="row g-4">
 
-    <div class="card" data-aos="fade-up" data-aos-delay="100">
-      <h3>☀ Solar Energy</h3>
-      <p>Năng lượng sạch từ mặt trời giúp bảo vệ môi trường.</p>
+      <div class="col-md-4">
+        <div class="feature-box">
+          <div class="icon">🌞</div>
+          <h5>Clean Energy</h5>
+          <p>Reduce carbon footprint with renewable energy solutions.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box">
+          <div class="icon">♻️</div>
+          <h5>Sustainability</h5>
+          <p>Smart systems designed for long-term environmental impact.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box">
+          <div class="icon">🚀</div>
+          <h5>Innovation</h5>
+          <p>Modern technology for efficient and scalable solutions.</p>
+        </div>
+      </div>
+
     </div>
-
-    <div class="card" data-aos="fade-up" data-aos-delay="200">
-      <h3>♻ Waste Management</h3>
-      <p>Quản lý rác thải hiệu quả và tái chế thông minh.</p>
-    </div>
-
-    <div class="card" data-aos="fade-up" data-aos-delay="300">
-      <h3>💧 Smart Irrigation</h3>
-      <p>Hệ thống tưới tiêu tiết kiệm nước và thông minh.</p>
-    </div>
-
   </div>
 </section>
 
-<!-- CONTACT -->
-<section class="contact" id="contact">
-  <h2 data-aos="fade-down">Contact Us</h2>
-
-  <form data-aos="zoom-in">
-    <input type="text" placeholder="Họ tên" required>
-    <input type="email" placeholder="Email" required>
-    <textarea placeholder="Lời nhắn"></textarea>
-    <button type="submit">Gửi</button>
-  </form>
+<!-- CTA -->
+<section class="cta-section text-center text-white py-5">
+  <div class="container">
+    <h2>Start Your Green Journey Today</h2>
+    <a href="contact.html" class="btn btn-light btn-lg mt-3">Contact Us</a>
+  </div>
 </section>
 
 <!-- FOOTER -->
-<footer>
-  <p>© 2026 Green Tech Hub</p>
+<footer class="bg-dark text-white text-center py-3">
+  <p class="mb-0">© 2026 Green Tech Hub</p>
 </footer>
 
-<!-- AOS Script -->
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-<script>
-  AOS.init({
-    duration: 1000,
-    once: true
-  });
-</script>
+<!-- STYLE -->
+<style>
+body {
+    padding-top: 70px;
+}
+
+/* HERO */
+.hero-section {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e') center/cover no-repeat;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    animation: fadeDown 1s ease;
+}
+
+/* ABOUT */
+.about-section {
+    animation: fadeUp 1s ease;
+}
+
+/* FEATURES */
+.features-section {
+    background: linear-gradient(to right, #e6f4ea, #ffffff);
+}
+
+.feature-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.feature-box:hover {
+    transform: translateY(-10px);
+}
+
+.icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* CTA */
+.cta-section {
+    background: linear-gradient(to right, #198754, #145c32);
+}
+
+/* ANIMATION */
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
