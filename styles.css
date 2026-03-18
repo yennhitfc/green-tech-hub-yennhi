@@ -12,12 +12,12 @@ header {
 
 .hero {
   background: lightgreen;
-  padding: 50px;
+  padding: 100px;
   text-align: center;
 }
 
 .solutions {
-  padding: 20px;
+  padding: 100px;
 }
 
 .card {
