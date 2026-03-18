@@ -4,34 +4,70 @@
   <meta charset="UTF-8">
   <title>Green Tech Hub</title>
   <link rel="stylesheet" href="style.css">
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 </head>
 <body>
 
-<header>
-  <h1>Green Tech Hub</h1>
-  <p>Technology for a Greener Future</p>
-</header>
-
+<!-- HERO -->
 <section class="hero">
-  <h2>Giải pháp công nghệ xanh</h2>
+  <div class="overlay" data-aos="fade-up">
+    <h1>Green Tech Hub</h1>
+    <p>Technology for a Greener Future</p>
+    <a href="#contact" class="btn">Get Started</a>
+  </div>
 </section>
 
+<!-- SOLUTIONS -->
 <section class="solutions">
-  <h2>Our Solutions</h2>
-  <div class="card">Solar Energy</div>
-  <div class="card">Waste Management</div>
-  <div class="card">Smart Irrigation</div>
+  <h2 data-aos="fade-down">Our Solutions</h2>
+
+  <div class="solution-container">
+
+    <div class="card" data-aos="fade-up" data-aos-delay="100">
+      <h3>☀ Solar Energy</h3>
+      <p>Năng lượng sạch từ mặt trời giúp bảo vệ môi trường.</p>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="200">
+      <h3>♻ Waste Management</h3>
+      <p>Quản lý rác thải hiệu quả và tái chế thông minh.</p>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="300">
+      <h3>💧 Smart Irrigation</h3>
+      <p>Hệ thống tưới tiêu tiết kiệm nước và thông minh.</p>
+    </div>
+
+  </div>
 </section>
 
-<section class="contact">
-  <h2>Liên hệ</h2>
-  <form>
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2 data-aos="fade-down">Contact Us</h2>
+
+  <form data-aos="zoom-in">
     <input type="text" placeholder="Họ tên" required>
     <input type="email" placeholder="Email" required>
     <textarea placeholder="Lời nhắn"></textarea>
     <button type="submit">Gửi</button>
   </form>
 </section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Green Tech Hub</p>
+</footer>
+
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
 
 </body>
 </html>
